@@ -1,0 +1,3 @@
+/Users/makpal/Projects/pixel-sandbox/build/CMakeFiles/pixel_sandbox.dir
+/Users/makpal/Projects/pixel-sandbox/build/CMakeFiles/edit_cache.dir
+/Users/makpal/Projects/pixel-sandbox/build/CMakeFiles/rebuild_cache.dir

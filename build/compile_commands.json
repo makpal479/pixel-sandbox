@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/Users/makpal/Projects/pixel-sandbox/build",
+  "command": "/usr/bin/c++  -isystem /opt/homebrew/include -std=gnu++17 -arch arm64 -o CMakeFiles/pixel_sandbox.dir/src/main.cpp.o -c /Users/makpal/Projects/pixel-sandbox/src/main.cpp",
+  "file": "/Users/makpal/Projects/pixel-sandbox/src/main.cpp",
+  "output": "CMakeFiles/pixel_sandbox.dir/src/main.cpp.o"
+}
+]
